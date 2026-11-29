@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T21:56:54.288630Z",
+  "generated_at": "2026-11-29T21:58:02.002467Z",
   "plan_start": "2026-09-25",
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "stats": {
-    "sessions_done": 27,
+    "sessions_done": 26,
     "sessions_total": 36,
-    "total_distance_m": 118800.0,
-    "total_duration_s": 213253.7557067871
+    "total_distance_m": 121825.0,
+    "total_duration_s": 218485.04861450195
   },
   "hr_zones": {
     "z1_floor": 93,
@@ -415,9 +415,12 @@
     {
       "workout_key": "L5.3",
       "rotation_index": 36,
-      "status": "done",
-      "activity_id": 25225704561,
-      "attempts": []
+      "status": "next",
+      "activity_id": null,
+      "attempts": [
+        25225704561,
+        25236182954
+      ]
     }
   ],
   "activities": [
@@ -2199,8 +2202,66 @@
       "pool_length": 25.0,
       "avg_swolf": 39.0,
       "lap_count": 16,
-      "journal": null,
+      "journal": {
+        "longest_m": 1525,
+        "longest_buoy": false,
+        "free_longest_m": 1525,
+        "rest_s": 100,
+        "z4_ok": 2,
+        "z4_n": 3,
+        "gate": false,
+        "breath": 5,
+        "sink": 5,
+        "shoulder": 5
+      },
       "watch_distance_m": 3050.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25236182954,
+      "name": "L5.3 • 3000m • Long 3000",
+      "start_local": "2026-11-29 19:48:09",
+      "date": "2026-11-29",
+      "distance_m": 3025.0,
+      "duration_s": 4564.89892578125,
+      "moving_duration_s": 3654.673095703125,
+      "avg_hr": 131.0,
+      "max_hr": 150.0,
+      "calories": 713.0,
+      "pool_length": 25.0,
+      "avg_swolf": 37.0,
+      "lap_count": 16,
+      "journal": {
+        "longest_m": 1525,
+        "longest_buoy": false,
+        "free_longest_m": 1525,
+        "rest_s": 153,
+        "z4_ok": 2,
+        "z4_n": 3,
+        "gate": false,
+        "breath": 5,
+        "sink": 5,
+        "shoulder": 5
+      },
+      "watch_distance_m": 3025.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25236309504,
+      "name": "B.KICK • 250m • Bonus Kickbo",
+      "start_local": "2026-11-29 21:07:19",
+      "date": "2026-11-29",
+      "distance_m": 0.0,
+      "duration_s": 666.3939819335938,
+      "moving_duration_s": 0.0,
+      "avg_hr": 116.0,
+      "max_hr": 129.0,
+      "calories": 105.0,
+      "pool_length": 25.0,
+      "avg_swolf": 0.0,
+      "lap_count": 5,
+      "journal": null,
+      "watch_distance_m": 0.0,
       "skipped_m": 0.0
     }
   ]
