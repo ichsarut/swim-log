@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T19:21:33.682951Z",
+  "generated_at": "2026-12-19T18:57:50.355374Z",
   "plan_start": "2026-09-25",
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
-    "total_distance_m": 129150.0,
-    "total_duration_s": 231002.68069458008
+    "total_distance_m": 132150.0,
+    "total_duration_s": 235986.88186645508
   },
   "hr_zones": {
     "z1_floor": 93,
@@ -2316,6 +2316,24 @@
       "lap_count": 17,
       "journal": null,
       "watch_distance_m": 2500.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25443969473,
+      "name": "L5.3 • 3000m • Long 3000",
+      "start_local": "2026-12-19 19:42:44",
+      "date": "2026-12-19",
+      "distance_m": 3000.0,
+      "duration_s": 4984.201171875,
+      "moving_duration_s": 4320.5888671875,
+      "avg_hr": 115.0,
+      "max_hr": 133.0,
+      "calories": 602.0,
+      "pool_length": 25.0,
+      "avg_swolf": 42.0,
+      "lap_count": 19,
+      "journal": null,
+      "watch_distance_m": 3000.0,
       "skipped_m": 0.0
     }
   ]
