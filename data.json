@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T18:57:58.181545Z",
+  "generated_at": "2026-12-21T22:17:53.927991Z",
   "plan_start": "2026-09-25",
-  "today": "2026-12-20",
+  "today": "2026-12-21",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
@@ -2278,7 +2278,18 @@
       "pool_length": 25.0,
       "avg_swolf": 37.0,
       "lap_count": 18,
-      "journal": null,
+      "journal": {
+        "longest_m": 1025,
+        "longest_buoy": false,
+        "free_longest_m": 1025,
+        "rest_s": 138,
+        "z4_ok": 6,
+        "z4_n": 6,
+        "gate": true,
+        "breath": 5,
+        "sink": 5,
+        "shoulder": 5
+      },
       "watch_distance_m": 1825.0,
       "skipped_m": 0.0
     },
@@ -2314,7 +2325,18 @@
       "pool_length": 25.0,
       "avg_swolf": 40.0,
       "lap_count": 17,
-      "journal": null,
+      "journal": {
+        "longest_m": 1000,
+        "longest_buoy": false,
+        "free_longest_m": 1000,
+        "rest_s": 107,
+        "z4_ok": 3,
+        "z4_n": 3,
+        "gate": false,
+        "breath": 5,
+        "sink": 5,
+        "shoulder": 5
+      },
       "watch_distance_m": 2500.0,
       "skipped_m": 0.0
     },
@@ -2332,7 +2354,18 @@
       "pool_length": 25.0,
       "avg_swolf": 42.0,
       "lap_count": 19,
-      "journal": null,
+      "journal": {
+        "longest_m": 1500,
+        "longest_buoy": false,
+        "free_longest_m": 1500,
+        "rest_s": 49,
+        "z4_ok": 3,
+        "z4_n": 3,
+        "gate": true,
+        "breath": null,
+        "sink": null,
+        "shoulder": null
+      },
       "watch_distance_m": 3000.0,
       "skipped_m": 0.0
     }
