@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T11:35:40.223055Z",
+  "generated_at": "2026-12-22T20:37:43.138404Z",
   "plan_start": "2026-09-25",
   "today": "2026-12-22",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
-    "total_distance_m": 132150.0,
-    "total_duration_s": 235986.88186645508
+    "total_distance_m": 134250.0,
+    "total_duration_s": 239404.53689575195
   },
   "hr_zones": {
     "z1_floor": 93,
@@ -2307,7 +2307,18 @@
       "pool_length": 25.0,
       "avg_swolf": 41.0,
       "lap_count": 16,
-      "journal": null,
+      "journal": {
+        "longest_m": 1500,
+        "longest_buoy": false,
+        "free_longest_m": 1500,
+        "rest_s": 76,
+        "z4_ok": 3,
+        "z4_n": 3,
+        "gate": true,
+        "breath": null,
+        "sink": null,
+        "shoulder": null
+      },
       "watch_distance_m": 3000.0,
       "skipped_m": 0.0
     },
@@ -2367,6 +2378,35 @@
         "shoulder": null
       },
       "watch_distance_m": 3000.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25472808982,
+      "name": "V5.1 • 2200m • Volume Steady",
+      "start_local": "2026-12-22 19:06:09",
+      "date": "2026-12-22",
+      "distance_m": 2100.0,
+      "duration_s": 3417.655029296875,
+      "moving_duration_s": 2494.72607421875,
+      "avg_hr": 124.0,
+      "max_hr": 145.0,
+      "calories": 525.0,
+      "pool_length": 25.0,
+      "avg_swolf": 35.0,
+      "lap_count": 15,
+      "journal": {
+        "longest_m": 800,
+        "longest_buoy": false,
+        "free_longest_m": 800,
+        "rest_s": 90,
+        "z4_ok": 4,
+        "z4_n": 4,
+        "gate": true,
+        "breath": 4,
+        "sink": 4,
+        "shoulder": 5
+      },
+      "watch_distance_m": 2100.0,
       "skipped_m": 0.0
     }
   ]
