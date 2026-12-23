@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T20:37:43.138404Z",
+  "generated_at": "2026-12-23T20:17:36.359111Z",
   "plan_start": "2026-09-25",
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
-    "total_distance_m": 134250.0,
-    "total_duration_s": 239404.53689575195
+    "total_distance_m": 136525.0,
+    "total_duration_s": 243586.00369262695
   },
   "hr_zones": {
     "z1_floor": 93,
@@ -2408,6 +2408,24 @@
       },
       "watch_distance_m": 2100.0,
       "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25483454093,
+      "name": "V5.2 • 1800m • Volume Form",
+      "start_local": "2026-12-23 19:09:19",
+      "date": "2026-12-23",
+      "distance_m": 2275.0,
+      "duration_s": 4181.466796875,
+      "moving_duration_s": 2800.677978515625,
+      "avg_hr": 128.0,
+      "max_hr": 175.0,
+      "calories": 613.0,
+      "pool_length": 25.0,
+      "avg_swolf": 36.0,
+      "lap_count": 45,
+      "journal": null,
+      "watch_distance_m": 2375.0,
+      "skipped_m": 100.0
     }
   ]
 }
