@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:19:21.145311Z",
+  "generated_at": "2026-12-26T19:12:12.372920Z",
   "plan_start": "2026-09-25",
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
@@ -2452,7 +2452,18 @@
       "pool_length": 25.0,
       "avg_swolf": 37.0,
       "lap_count": 6,
-      "journal": null,
+      "journal": {
+        "longest_m": null,
+        "longest_buoy": false,
+        "free_longest_m": null,
+        "rest_s": null,
+        "z4_ok": 0,
+        "z4_n": 1,
+        "gate": false,
+        "breath": 3,
+        "sink": 4,
+        "shoulder": 4
+      },
       "watch_distance_m": 1200.0,
       "skipped_m": 0.0
     }
