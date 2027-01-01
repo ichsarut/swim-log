@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T19:17:25.092161Z",
+  "generated_at": "2027-01-01T21:30:52.225941Z",
   "plan_start": "2026-09-25",
-  "today": "2026-12-27",
+  "today": "2027-01-01",
   "stats": {
     "sessions_done": 27,
     "sessions_total": 36,
-    "total_distance_m": 137725.0,
-    "total_duration_s": 245807.96463012695
+    "total_distance_m": 144550.0,
+    "total_duration_s": 257090.83279418945
   },
   "hr_zones": {
     "z1_floor": 93,
@@ -2465,6 +2465,100 @@
         "shoulder": 4
       },
       "watch_distance_m": 1200.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25532257643,
+      "name": "V5.2 • 1800m • Volume Form",
+      "start_local": "2026-12-28 19:34:32",
+      "date": "2026-12-28",
+      "distance_m": 1850.0,
+      "duration_s": 2942.030029296875,
+      "moving_duration_s": 2245.2939453125,
+      "avg_hr": 130.0,
+      "max_hr": 152.0,
+      "calories": 487.0,
+      "pool_length": 25.0,
+      "avg_swolf": 35.0,
+      "lap_count": 18,
+      "journal": {
+        "longest_m": null,
+        "longest_buoy": false,
+        "free_longest_m": null,
+        "rest_s": 76,
+        "z4_ok": 5,
+        "z4_n": 6,
+        "gate": false,
+        "breath": 4,
+        "sink": 4,
+        "shoulder": 4
+      },
+      "watch_distance_m": 1850.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25532493625,
+      "name": "Pool Swim",
+      "start_local": "2026-12-28 20:25:20",
+      "date": "2026-12-28",
+      "distance_m": 700.0,
+      "duration_s": 1233.759033203125,
+      "moving_duration_s": 815.4730224609375,
+      "avg_hr": 116.0,
+      "max_hr": 135.0,
+      "calories": 181.0,
+      "pool_length": 25.0,
+      "avg_swolf": 0.0,
+      "lap_count": 16,
+      "journal": null,
+      "watch_distance_m": 700.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25555660761,
+      "name": "V5.2 • 1800m • Volume Form",
+      "start_local": "2026-12-30 19:42:09",
+      "date": "2026-12-30",
+      "distance_m": 2075.0,
+      "duration_s": 3477.25,
+      "moving_duration_s": 2508.912109375,
+      "avg_hr": 120.0,
+      "max_hr": 141.0,
+      "calories": 497.0,
+      "pool_length": 25.0,
+      "avg_swolf": 36.0,
+      "lap_count": 18,
+      "journal": {
+        "longest_m": 1000,
+        "longest_buoy": false,
+        "free_longest_m": 1000,
+        "rest_s": 55,
+        "z4_ok": 6,
+        "z4_n": 6,
+        "gate": true,
+        "breath": 4,
+        "sink": 4,
+        "shoulder": 4
+      },
+      "watch_distance_m": 2075.0,
+      "skipped_m": 0.0
+    },
+    {
+      "activity_id": 25567265326,
+      "name": "L5.3 • 3000m • Long 3000",
+      "start_local": "2026-12-31 19:46:38",
+      "date": "2026-12-31",
+      "distance_m": 2200.0,
+      "duration_s": 3629.8291015625,
+      "moving_duration_s": 2952.031005859375,
+      "avg_hr": 112.0,
+      "max_hr": 134.0,
+      "calories": 434.0,
+      "pool_length": 25.0,
+      "avg_swolf": 40.0,
+      "lap_count": 9,
+      "journal": null,
+      "watch_distance_m": 2200.0,
       "skipped_m": 0.0
     }
   ]
